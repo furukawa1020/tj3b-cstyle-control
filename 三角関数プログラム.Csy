@@ -1,0 +1,19 @@
+Title:Sub-1 [ 三角関数プログラム ] DAISEN C-Style for TJ3B  [ Ver.20160827 ]
+CN01:Ball
+CN02:Line
+CN03:L-Ball
+CN04:R-Ball
+CN05:MD-pluse
+CN06:Back-Ball
+CN07:MD1
+CN08:MD2
+CN09:L-Line
+CN10:R-Line
+[0000]:sno:08,cno:07,val:111111-111110-003002,cmt:
+[0001]:sno:31,cno:31,val:000310-000000-000000,cmt:前
+[0002]:sno:31,cno:31,val:010330-000000-000000,cmt:左
+[0003]:sno:31,cno:31,val:020340-000000-000000,cmt:右
+[0004]:sno:31,cno:31,val:030360-000000-000000,cmt:後ろ
+[0005]:sno:31,cno:32,val:230022-000003-000000,cmt:
+[0006]:sno:31,cno:32,val:240042-000001-000000,cmt:
+[0007]:sno:33,cno:33,val:000000-000000-000000,cmt:gV[VAR_E]=atan2(gV[VAR_X],gV[VAR_Y])*57;

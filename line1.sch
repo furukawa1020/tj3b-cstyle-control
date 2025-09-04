@@ -1,0 +1,135 @@
+EESchema Schematic File Version 4
+LIBS:tesuto-cache
+EELAYER 26 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L Device:LED D1
+U 1 1 5CFE3DF4
+P 1700 2350
+F 0 "D1" V 1738 2233 50  0000 R CNN
+F 1 "LED" V 1647 2233 50  0000 R CNN
+F 2 "LED_THT:LED_D3.0mm_Clear" H 1700 2350 50  0001 C CNN
+F 3 "~" H 1700 2350 50  0001 C CNN
+	1    1700 2350
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:R R1
+U 1 1 5CFE3E88
+P 1700 2850
+F 0 "R1" H 1770 2896 50  0000 L CNN
+F 1 "R" H 1770 2805 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal" V 1630 2850 50  0001 C CNN
+F 3 "~" H 1700 2850 50  0001 C CNN
+	1    1700 2850
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector:Conn_01x03_Male J1
+U 1 1 5CFE454C
+P 1150 2200
+F 0 "J1" H 1256 2478 50  0000 C CNN
+F 1 "Conn_01x03_Male" H 1256 2387 50  0000 C CNN
+F 2 "Connector_JST:JST_XH_B03B-XH-A_1x03_P2.50mm_Vertical" H 1150 2200 50  0001 C CNN
+F 3 "~" H 1150 2200 50  0001 C CNN
+	1    1150 2200
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:LED D4
+U 1 1 5D04DC6E
+P 2050 2350
+F 0 "D4" H 2041 2566 50  0000 C CNN
+F 1 "LED" H 2041 2475 50  0000 C CNN
+F 2 "LED_THT:LED_D3.0mm_Clear" H 2050 2350 50  0001 C CNN
+F 3 "~" H 2050 2350 50  0001 C CNN
+	1    2050 2350
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	1700 2700 1700 2500
+$Comp
+L Device:R R2
+U 1 1 5D052B52
+P 2050 2850
+F 0 "R2" H 2120 2896 50  0000 L CNN
+F 1 "R" H 2120 2805 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal" V 1980 2850 50  0001 C CNN
+F 3 "~" H 2050 2850 50  0001 C CNN
+	1    2050 2850
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2050 3000 2050 3050
+Wire Wire Line
+	2050 2500 2050 2700
+Connection ~ 1700 2200
+Wire Wire Line
+	2050 2200 1700 2200
+Wire Wire Line
+	1350 2200 1700 2200
+Wire Wire Line
+	1350 3000 1700 3000
+Wire Wire Line
+	2050 3050 1350 3050
+Wire Wire Line
+	1350 3050 1350 3000
+Connection ~ 1350 3000
+$Comp
+L Device:D_Photo D3
+U 1 1 5D07CAAB
+P 3150 2100
+F 0 "D3" V 3146 2022 50  0000 R CNN
+F 1 "D_Photo" V 3055 2022 50  0000 R CNN
+F 2 "LED_THT:LED_D3.0mm_IRBlack" H 3100 2100 50  0001 C CNN
+F 3 "~" H 3100 2100 50  0001 C CNN
+	1    3150 2100
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:D_Photo D2
+U 1 1 5D07CD88
+P 2650 2100
+F 0 "D2" V 2646 2022 50  0000 R CNN
+F 1 "D_Photo" V 2555 2022 50  0000 R CNN
+F 2 "LED_THT:LED_D3.0mm_IRBlack" H 2600 2100 50  0001 C CNN
+F 3 "~" H 2600 2100 50  0001 C CNN
+	1    2650 2100
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	1350 1900 1350 2100
+Wire Wire Line
+	1350 2300 1350 3000
+Wire Wire Line
+	2650 1900 2650 2000
+Wire Wire Line
+	1350 1900 2650 1900
+Wire Wire Line
+	2650 1900 3150 1900
+Wire Wire Line
+	3150 1900 3150 2000
+Connection ~ 2650 1900
+Wire Wire Line
+	2650 2300 2650 3050
+Wire Wire Line
+	2650 3050 2050 3050
+Connection ~ 2050 3050
+Wire Wire Line
+	3150 2300 3150 3050
+Wire Wire Line
+	3150 3050 2650 3050
+Connection ~ 2650 3050
+$EndSCHEMATC
